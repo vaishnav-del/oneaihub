@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+google-genai
+libsql-client
+bcrypt
+sqlalchemy
+requests
+python-multipart
+gTTS
